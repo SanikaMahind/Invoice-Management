@@ -37,7 +37,7 @@ Press `Ctrl+C` once to stop both services.
 - Payment status is Unpaid, Partially Paid or Paid according to the remaining balance.
 
 ## Database
-The SQLite database is stored at `server/database/gst_invoice.db`. Keep this file if you want to retain existing invoice and payment records. Do not delete it when updating the project.
+The SQLite database is created at `server/database/gst_invoice.db` when the server starts. Database files are excluded from Git so invoice and payment records are not published. Keep your local database file to retain existing records.
 
 ## Build frontend
 
