@@ -1,0 +1,12 @@
+{
+  "name": "enerscript-gst-invoice",
+  "version": "1.0.0",
+  "private": true,
+  "description": "GST Invoice Management System - combined frontend and backend runner",
+  "scripts": {
+    "setup": "npm install --prefix server && npm install --prefix client",
+    "dev": "node scripts/dev.js",
+    "build": "npm run build --prefix client",
+    "start": "node server/server.js"
+  }
+}
