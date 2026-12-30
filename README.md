@@ -1,4 +1,6 @@
-# Enerscript GST Invoice Management System
+# Invoice-Management
+
+## Enerscript GST Invoice Management System
 
 ## Technology stack
 - Frontend: React, Vite, React Router, Axios
